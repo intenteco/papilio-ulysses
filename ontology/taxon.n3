@@ -1,0 +1,26 @@
+@prefix bio: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix twin: <https://ecopunk.org/ontology/twin#> .
+
+<https://ecopunk.org/entity/taxa/papilio-ulysses> a bio:HexapodInsect ;
+    dct:title "Ulysses Butterfly" ;
+    bio:binomial "Papilio ulysses" ;
+    bio:vernacular "Ulysses butterfly" ;
+    bio:order "Lepidoptera" ;
+    bio:family "Papilionidae" ;
+    bio:metamorphosis "holometabolous" ;
+    bio:bodyLengthM 0.03500 ;
+    bio:wingspanM 0.10800 ;
+    bio:adultMassKg 0.00060000 ;
+    bio:rangeNote "Wet Tropics public range. Coarse public centroid only, not a residential coordinate." ;
+    bio:pivot "base_centered_ground_contact" ;
+    twin:hasFamilyManifest <https://ecopunk.org/entity/taxa/papilio-ulysses#twin-family> .
+
+<https://ecopunk.org/entity/taxa/papilio-ulysses#twin-family> a twin:TwinFamilyManifest ;
+    twin:stage <https://ecopunk.org/entity/taxa/papilio-ulysses#stage-egg> , <https://ecopunk.org/entity/taxa/papilio-ulysses#stage-larva-nymph> , <https://ecopunk.org/entity/taxa/papilio-ulysses#stage-pupa> , <https://ecopunk.org/entity/taxa/papilio-ulysses#stage-adult> ;
+    twin:note "Holometabolous pupa is stage 2 between larva and adult." .
+
+<https://ecopunk.org/entity/taxa/papilio-ulysses#stage-egg> a twin:LifeStage ; twin:stageName "Egg" ; twin:stageIndex 0 .
+<https://ecopunk.org/entity/taxa/papilio-ulysses#stage-larva-nymph> a twin:LifeStage ; twin:stageName "Larva-Nymph" ; twin:stageIndex 1 .
+<https://ecopunk.org/entity/taxa/papilio-ulysses#stage-pupa> a twin:LifeStage ; twin:stageName "Pupa" ; twin:stageIndex 2 .
+<https://ecopunk.org/entity/taxa/papilio-ulysses#stage-adult> a twin:LifeStage ; twin:stageName "Adult" ; twin:stageIndex 3 .
