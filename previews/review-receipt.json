@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 122944,
-    "path": "\\\\?\\C:\\github\\eco-intent\\papilio-ulysses\\dist\\papilio-ulysses.10d",
+    "path": "\\/?/<workspace>/eco-intent/papilio-ulysses/dist/papilio-ulysses.10d",
     "sha256": "666cc0da4cfb29bd749d666db619e82e457584daf90a231f3f566e3318fe5305"
   },
   "textures": {

@@ -1,7 +1,13 @@
-@prefix bio: <https://ecopunk.org/ontology/biosphere#> .
-@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix q42: <https://ns.civics.au/schema/q42#> .
+@prefix taxon: <https://ns.civics.au/entity/taxa/> .
 
-<https://ecopunk.org/entity/taxa/papilio-ulysses> a bio:HexapodInsect ;
-    rdfs:label "Ulysses Butterfly" ;
-    bio:primaryGeometry "dist/papilio-ulysses-pbr.10d" ;
-    bio:actuation "source/actuation.vibe" .
+taxon:papilio-ulysses-package
+    a dcat:Dataset, q42:PackageIndex ;
+    dct:title "Papilio ulysses Linnaeus Package Index"@en ;
+    dct:subject taxon:papilio-ulysses ;
+    q42:bundlePath "dist/papilio-ulysses.hmc" ;
+    q42:primaryContainer "dist/papilio-ulysses-pbr.10d" ;
+    q42:impostorAtlas "dist/papilio-ulysses.impo" ;
+    q42:humanReviewStatus "PENDING_HUMAN_REVIEW" .
