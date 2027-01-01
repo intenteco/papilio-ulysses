@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 122944,
-    "path": "\\/?/<workspace>/eco-intent/papilio-ulysses/dist/papilio-ulysses.10d",
-    "sha256": "666cc0da4cfb29bd749d666db619e82e457584daf90a231f3f566e3318fe5305"
+    "bytes": 136576,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\papilio-ulysses\\subd\\export\\papilio-ulysses-pbr.10d",
+    "sha256": "aac1065a375a2202c72725cd90a0c6bb287e5fc7472a4f8a6bda89e1a72ff3de"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 144760,
+      "bytes": 4791952,
       "camera_distance_applied": 0.1645936220884323,
       "camera_distance_requested": 0.1645936220884323,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "dcbaccf31423ff0f833828a2c87026e674b08704c8472e5a321f237dae3901f7",
+      "sha256": "b6394c0f1de3582e6662fc37e92236c32107e5ece5f764b6e2ea914540c95307",
       "width": 2048
     },
     {
-      "bytes": 115483,
+      "bytes": 4745399,
       "camera_distance_applied": 0.1645936220884323,
       "camera_distance_requested": 0.1645936220884323,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "bf4a4acaa9d0094b3b8f79029bb3864cf395f1183d946e6dcf8428271e611056",
+      "sha256": "780b287902a224e8e86f5b833f0c8a454249cceca2f4a167c4498ea2c59675b2",
       "width": 2048
     },
     {
-      "bytes": 141865,
+      "bytes": 4768438,
       "camera_distance_applied": 0.1645936220884323,
       "camera_distance_requested": 0.1645936220884323,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "40c6dc30c6aec0795e1e076cb71d85b8a921b4a451890176bff376d25a271da1",
+      "sha256": "f76700952e54814e9dc761fea4204114d6c3f0362275233123d763033914ca86",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-16",
-  "slug": "papilio-ulysses",
-  "inspected_by_generator": false
+  ]
 }
