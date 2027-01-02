@@ -42,7 +42,7 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
     "requested_camera_distance": 0.1645936220884323,
     "screen_space_ao_available": true,
@@ -60,19 +60,21 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 136576,
-    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\papilio-ulysses\\subd\\export\\papilio-ulysses-pbr.10d",
-    "sha256": "aac1065a375a2202c72725cd90a0c6bb287e5fc7472a4f8a6bda89e1a72ff3de"
+    "bytes": 139712,
+    "path": "\\\\?\\C:\\github\\eco-intent\\papilio-ulysses\\dist\\papilio-ulysses-pbr.10d",
+    "sha256": "5d27e1c1f5febdda8531e3dee05e3fa94dc3cb39d73b87218c58b68707595119"
   },
   "textures": {
-    "auto_discovered": false,
+    "asset_key": "outputs/papilio-ulysses-pbr.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\eco-intent\\papilio-ulysses\\dist\\papilio-ulysses.hmc",
+    "hmc_sha256": "787b885e7857a4ffeb34a4f51d0c59516aad6501184673a5c8eb0ceba1501e34",
     "requested": 0,
-    "resident": 0,
-    "status": "no external MAT4 textures referenced"
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 4791952,
+      "bytes": 687701,
       "camera_distance_applied": 0.1645936220884323,
       "camera_distance_requested": 0.1645936220884323,
       "camera_pitch": 0.2800000011920929,
@@ -83,12 +85,12 @@
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "b6394c0f1de3582e6662fc37e92236c32107e5ece5f764b6e2ea914540c95307",
-      "width": 2048
+      "height": 768,
+      "sha256": "3b2e1085338cdc0c23a75bb979e1edbca23bbdaceb9a5032ada18b8fda0bf2f0",
+      "width": 768
     },
     {
-      "bytes": 4745399,
+      "bytes": 674286,
       "camera_distance_applied": 0.1645936220884323,
       "camera_distance_requested": 0.1645936220884323,
       "camera_pitch": 0.11999999731779099,
@@ -99,12 +101,12 @@
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "780b287902a224e8e86f5b833f0c8a454249cceca2f4a167c4498ea2c59675b2",
-      "width": 2048
+      "height": 768,
+      "sha256": "53d069b908c7134eb4967edd35a85c3d6e16d7b5f2b5fb83b4e70b710dac7b9c",
+      "width": 768
     },
     {
-      "bytes": 4768438,
+      "bytes": 679944,
       "camera_distance_applied": 0.1645936220884323,
       "camera_distance_requested": 0.1645936220884323,
       "camera_pitch": 0.11999999731779099,
@@ -115,9 +117,9 @@
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "f76700952e54814e9dc761fea4204114d6c3f0362275233123d763033914ca86",
-      "width": 2048
+      "height": 768,
+      "sha256": "ade8b41544f15f8e6019db3b01ed71882bd3a419b0c3829561156c0568fdacf7",
+      "width": 768
     }
   ]
 }
